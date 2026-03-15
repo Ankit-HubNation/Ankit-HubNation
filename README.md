@@ -1,10 +1,5 @@
 # 💫 About Me:
-• Computer Science & Engineering Student
-• AI & Machine Learning Developer
-• 1st Place National Hackathon Winner (AI/ML)
-• Ex-Software Development Engineer Intern at BLUE STOCK.in
-• Building Real-World AI Systems and Web Applications
-• Python | Flask | SQL | Machine Learning | Web Development
+• Computer Science & Engineering Student• AI & Machine Learning Developer• 1st Place National Hackathon Winner (AI/ML)• Ex-Software Development Engineer Intern at BLUE STOCK.in• Building Real-World AI Systems and Web Applications• Python | Flask | SQL | Machine Learning | Web Development
 
 
 ## 🌐 Socials:
