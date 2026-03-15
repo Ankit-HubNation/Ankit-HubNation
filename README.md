@@ -1,5 +1,10 @@
 # 💫 About Me:
-am a national level hacckaton winner<br>am intrested in machine learning<br>open cv  hackathons<br>am a computer science engineering student <br>i love coding and physical activities
+• Computer Science & Engineering Student
+• AI & Machine Learning Developer
+• 1st Place National Hackathon Winner (AI/ML)
+• Ex-Software Development Engineer Intern at BLUE STOCK.in
+• Building Real-World AI Systems and Web Applications
+• Python | Flask | SQL | Machine Learning | Web Development
 
 
 ## 🌐 Socials:
